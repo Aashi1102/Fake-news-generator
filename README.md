@@ -43,7 +43,7 @@ This project helped me practice and strengthen my Python basics, including:
 
  2. Run the script
 
-    python fake_news_generator.py
+    fake_news_generator.py
 
 3.Choose a category and enjoy fun, random headlines! 🎉
 
