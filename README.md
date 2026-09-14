@@ -1,6 +1,6 @@
-# 📰 Fake News Generator using Python  
+# 📰 Funny News Generator using Python  
 
-🚀 **Excited to share my new Python mini-project: Fake News Generator!**
+🚀 **Excited to share my new Python mini-project: Funny News Generator!**
 
 This fun Python project **randomly generates fake headlines** in multiple categories such as:  
 
@@ -38,12 +38,12 @@ This project helped me practice and strengthen my Python basics, including:
 
 1. Clone this repository  
    ```bash
-   git clone https://github.com/Aashi1102/fake-news-generator.git
-   cd fake-news-generator
+   git clone https://github.com/Aashi1102/Funny-news-generator.git
+   cd funny-news-generator
 
  2. Run the script
 
-    fake_news_generator.py
+    funny_news_generator.py
 
 3.Choose a category and enjoy fun, random headlines! 🎉
 
@@ -55,8 +55,6 @@ This project helped me practice and strengthen my Python basics, including:
 
 
 **💬 Connect & Explore**
-
-🔗 Project link:
 
 📩 Open for feedback, ideas, and collaboration!
 
